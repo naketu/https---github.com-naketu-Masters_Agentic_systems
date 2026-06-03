@@ -1,0 +1,29 @@
+{
+  "df_path": "/Users/nikitaaksenov/Desktop/ВКР/Work/models_kaggle/kaggle_data/playground-series-s6e2-heart/train.csv",
+  "train_path": "trained_models/heart_dataset/hd_1train_part.csv",
+  "anomaly_path": "trained_models/heart_dataset/hd_1anomaly_part.csv",
+  "target_column": "Heart Disease",
+  "model_path": "trained_models/heart_dataset/hd_1.cbm",
+  "task_type": "binary_classification",
+  "metric_name": "F1",
+  "train_metric": 0.8909932938630778,
+  "test_metric": 0.8889257077218277,
+  "numerical_features": [
+    "Cholesterol"
+  ],
+  "categorical_features": [
+    "Age",
+    "Sex",
+    "Chest pain type",
+    "BP",
+    "FBS over 120",
+    "EKG results",
+    "Max HR",
+    "Exercise angina",
+    "ST depression",
+    "Slope of ST",
+    "Number of vessels fluro",
+    "Thallium",
+    "Heart Disease"
+  ]
+}

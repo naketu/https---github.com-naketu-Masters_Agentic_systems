@@ -1,0 +1,994 @@
+{
+    "metrics": [
+        {
+            "id": "e4f2ea2dab7ab3a65b16ef5124d02db4",
+            "metric_name": "Accuracy(classification_name=default)",
+            "config": {
+                "type": "evidently:metric_v2:Accuracy",
+                "classification_name": "default"
+            },
+            "value": 0.8813
+        },
+        {
+            "id": "3c2d79a01c4f6539c105bc7dff803faa",
+            "metric_name": "Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",
+            "config": {
+                "type": "evidently:metric_v2:Precision",
+                "classification_name": "default",
+                "conf_matrix": true,
+                "pr_curve": false,
+                "pr_table": false
+            },
+            "value": 0.8795449475797457
+        },
+        {
+            "id": "11c1894b301e560af740a01ee9739c2a",
+            "metric_name": "Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",
+            "config": {
+                "type": "evidently:metric_v2:Recall",
+                "classification_name": "default",
+                "conf_matrix": true,
+                "pr_curve": false,
+                "pr_table": false
+            },
+            "value": 0.859041394335512
+        },
+        {
+            "id": "2df7cb543daa4f42d1d5cdad5bb551ae",
+            "metric_name": "F1Score(classification_name=default,conf_matrix=True)",
+            "config": {
+                "type": "evidently:metric_v2:F1Score",
+                "classification_name": "default",
+                "conf_matrix": true
+            },
+            "value": 0.8691722693706602
+        },
+        {
+            "id": "aede79b5b66270f86918a2111b694162",
+            "metric_name": "TPR(classification_name=default,pr_table=False)",
+            "config": {
+                "type": "evidently:metric_v2:TPR",
+                "classification_name": "default",
+                "pr_table": false
+            },
+            "value": 0.859041394335512
+        },
+        {
+            "id": "48b057cb0301dad5740a4a1a25050ffe",
+            "metric_name": "TNR(classification_name=default,pr_table=False)",
+            "config": {
+                "type": "evidently:metric_v2:TNR",
+                "classification_name": "default",
+                "pr_table": false
+            },
+            "value": 0.9001848428835489
+        },
+        {
+            "id": "2e6d045688c97855c5661e6a8f6bd2e5",
+            "metric_name": "FPR(classification_name=default,pr_table=False)",
+            "config": {
+                "type": "evidently:metric_v2:FPR",
+                "classification_name": "default",
+                "pr_table": false
+            },
+            "value": 0.09981515711645102
+        },
+        {
+            "id": "d183f8fb51722080c04c08958a4579ff",
+            "metric_name": "FNR(classification_name=default,pr_table=False)",
+            "config": {
+                "type": "evidently:metric_v2:FNR",
+                "classification_name": "default",
+                "pr_table": false
+            },
+            "value": 0.140958605664488
+        },
+        {
+            "id": "960da7cc5ae6dfee13853a0b222466ca",
+            "metric_name": "F1ByLabel(classification_name=default)",
+            "config": {
+                "type": "evidently:metric_v2:F1ByLabel",
+                "classification_name": "default"
+            },
+            "value": {
+                "Absence": 0.8913700009151643,
+                "Presence": 0.8691722693706602
+            }
+        },
+        {
+            "id": "57f465d9f518c33f7672e42e807a1737",
+            "metric_name": "PrecisionByLabel(classification_name=default)",
+            "config": {
+                "type": "evidently:metric_v2:PrecisionByLabel",
+                "classification_name": "default"
+            },
+            "value": {
+                "Absence": 0.8827261192677179,
+                "Presence": 0.8795449475797457
+            }
+        },
+        {
+            "id": "66b666a06110f2e57883b2a7365fcf45",
+            "metric_name": "RecallByLabel(classification_name=default)",
+            "config": {
+                "type": "evidently:metric_v2:RecallByLabel",
+                "classification_name": "default"
+            },
+            "value": {
+                "Absence": 0.9001848428835489,
+                "Presence": 0.859041394335512
+            }
+        },
+        {
+            "id": "15e89f895b482f9b84ba7274ed18a106",
+            "metric_name": "DriftedColumnsCount(drift_share=0.5)",
+            "config": {
+                "type": "evidently:metric_v2:DriftedColumnsCount",
+                "drift_share": 0.5
+            },
+            "value": {
+                "count": 1,
+                "share": 0.07142857142857142
+            }
+        },
+        {
+            "id": "8f5d1c60a32d6fc1bd54bc53af61d8e8",
+            "metric_name": "ValueDrift(column=Age,method=Wasserstein distance (normed),threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "Age",
+                "method": "Wasserstein distance (normed)",
+                "threshold": 0.1
+            },
+            "value": 0.32671764962975036
+        },
+        {
+            "id": "0d8968abcbd907938ace7936cfd5103c",
+            "metric_name": "ValueDrift(column=BP,method=Wasserstein distance (normed),threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "BP",
+                "method": "Wasserstein distance (normed)",
+                "threshold": 0.1
+            },
+            "value": 0.011249267365385436
+        },
+        {
+            "id": "41b6b7aca94431c3c81fc7a26eed7787",
+            "metric_name": "ValueDrift(column=Cholesterol,method=Wasserstein distance (normed),threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "Cholesterol",
+                "method": "Wasserstein distance (normed)",
+                "threshold": 0.1
+            },
+            "value": 0.015526184617706594
+        },
+        {
+            "id": "3133b174770b80e180dda8d9656d8c1e",
+            "metric_name": "ValueDrift(column=Max HR,method=Wasserstein distance (normed),threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "Max HR",
+                "method": "Wasserstein distance (normed)",
+                "threshold": 0.1
+            },
+            "value": 0.010042824727415167
+        },
+        {
+            "id": "86412f949a8780ec1d127cdc70fe8c0b",
+            "metric_name": "ValueDrift(column=ST depression,method=Wasserstein distance (normed),threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "ST depression",
+                "method": "Wasserstein distance (normed)",
+                "threshold": 0.1
+            },
+            "value": 0.008965943105154594
+        },
+        {
+            "id": "aa451151247cea20edd37ac847adbed1",
+            "metric_name": "ValueDrift(column=Sex,method=Jensen-Shannon distance,threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "Sex",
+                "method": "Jensen-Shannon distance",
+                "threshold": 0.1
+            },
+            "value": 0.00020758443114976275
+        },
+        {
+            "id": "de498dba18494c4a68b2185a0ded6c12",
+            "metric_name": "ValueDrift(column=Chest pain type,method=Jensen-Shannon distance,threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "Chest pain type",
+                "method": "Jensen-Shannon distance",
+                "threshold": 0.1
+            },
+            "value": 0.008572354760392677
+        },
+        {
+            "id": "5b0ac1440a25be97022d3ea2cf3a09bb",
+            "metric_name": "ValueDrift(column=FBS over 120,method=Jensen-Shannon distance,threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "FBS over 120",
+                "method": "Jensen-Shannon distance",
+                "threshold": 0.1
+            },
+            "value": 0.0024793833842904527
+        },
+        {
+            "id": "08bec89615c8b50308f1b0a158d7bec7",
+            "metric_name": "ValueDrift(column=EKG results,method=Jensen-Shannon distance,threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "EKG results",
+                "method": "Jensen-Shannon distance",
+                "threshold": 0.1
+            },
+            "value": 0.00643107209589118
+        },
+        {
+            "id": "070a73018520112b2fc1db2556e20774",
+            "metric_name": "ValueDrift(column=Exercise angina,method=Jensen-Shannon distance,threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "Exercise angina",
+                "method": "Jensen-Shannon distance",
+                "threshold": 0.1
+            },
+            "value": 0.0014848918705633828
+        },
+        {
+            "id": "6a7cfa0b1b70a5c638dd662f0ea248d3",
+            "metric_name": "ValueDrift(column=Slope of ST,method=Jensen-Shannon distance,threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "Slope of ST",
+                "method": "Jensen-Shannon distance",
+                "threshold": 0.1
+            },
+            "value": 0.006757527833780295
+        },
+        {
+            "id": "e0e8c6e08c8027389015c65f4705992c",
+            "metric_name": "ValueDrift(column=Number of vessels fluro,method=Jensen-Shannon distance,threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "Number of vessels fluro",
+                "method": "Jensen-Shannon distance",
+                "threshold": 0.1
+            },
+            "value": 0.00707319922782337
+        },
+        {
+            "id": "b5b79e86a6078258a654c76d805de2ee",
+            "metric_name": "ValueDrift(column=Thallium,method=Jensen-Shannon distance,threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "Thallium",
+                "method": "Jensen-Shannon distance",
+                "threshold": 0.1
+            },
+            "value": 0.003955060430321513
+        },
+        {
+            "id": "63446143dff9de4fbf4583e6bb16f30c",
+            "metric_name": "ValueDrift(column=Heart Disease,method=Jensen-Shannon distance,threshold=0.1)",
+            "config": {
+                "type": "evidently:metric_v2:ValueDrift",
+                "column": "Heart Disease",
+                "method": "Jensen-Shannon distance",
+                "threshold": 0.1
+            },
+            "value": 0.007570627787490095
+        }
+    ],
+    "tests": [
+        {
+            "id": "eq",
+            "name": "Accuracy metric: Equal 0.892 ± 0.178",
+            "description": "Accuracy metric: Actual value 0.881  expected 0.892 ± 0.178",
+            "metric_config": {
+                "metric_id": "e4f2ea2dab7ab3a65b16ef5124d02db4",
+                "params": {
+                    "type": "evidently:metric_v2:Accuracy",
+                    "classification_name": "default"
+                }
+            },
+            "test_config": {
+                "type": "evidently:test_v2:EqualMetricTest",
+                "is_critical": true,
+                "alias": null,
+                "label_filters": null,
+                "expected": {
+                    "relative": 0.2,
+                    "absolute": null
+                }
+            },
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:SingleValueBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:EqualMetricTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null,
+                    "expected": {
+                        "relative": 0.2,
+                        "absolute": null
+                    }
+                },
+                "metric_fingerprint": "e4f2ea2dab7ab3a65b16ef5124d02db4"
+            }
+        },
+        {
+            "id": "eq",
+            "name": "Precision metric: Equal 0.885 ± 0.177",
+            "description": "Precision metric: Actual value 0.880  expected 0.885 ± 0.177",
+            "metric_config": {
+                "metric_id": "3c2d79a01c4f6539c105bc7dff803faa",
+                "params": {
+                    "type": "evidently:metric_v2:Precision",
+                    "classification_name": "default",
+                    "conf_matrix": true,
+                    "pr_curve": false,
+                    "pr_table": false
+                }
+            },
+            "test_config": {
+                "type": "evidently:test_v2:EqualMetricTest",
+                "is_critical": true,
+                "alias": null,
+                "label_filters": null,
+                "expected": {
+                    "relative": 0.2,
+                    "absolute": null
+                }
+            },
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:SingleValueBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:EqualMetricTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null,
+                    "expected": {
+                        "relative": 0.2,
+                        "absolute": null
+                    }
+                },
+                "metric_fingerprint": "3c2d79a01c4f6539c105bc7dff803faa"
+            }
+        },
+        {
+            "id": "eq",
+            "name": "Recall metric: Equal 0.871 ± 0.174",
+            "description": "Recall metric: Actual value 0.859  expected 0.871 ± 0.174",
+            "metric_config": {
+                "metric_id": "11c1894b301e560af740a01ee9739c2a",
+                "params": {
+                    "type": "evidently:metric_v2:Recall",
+                    "classification_name": "default",
+                    "conf_matrix": true,
+                    "pr_curve": false,
+                    "pr_table": false
+                }
+            },
+            "test_config": {
+                "type": "evidently:test_v2:EqualMetricTest",
+                "is_critical": true,
+                "alias": null,
+                "label_filters": null,
+                "expected": {
+                    "relative": 0.2,
+                    "absolute": null
+                }
+            },
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:SingleValueBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:EqualMetricTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null,
+                    "expected": {
+                        "relative": 0.2,
+                        "absolute": null
+                    }
+                },
+                "metric_fingerprint": "11c1894b301e560af740a01ee9739c2a"
+            }
+        },
+        {
+            "id": "eq",
+            "name": "F1 score metric: Equal 0.878 ± 0.176",
+            "description": "F1 score metric: Actual value 0.869  expected 0.878 ± 0.176",
+            "metric_config": {
+                "metric_id": "2df7cb543daa4f42d1d5cdad5bb551ae",
+                "params": {
+                    "type": "evidently:metric_v2:F1Score",
+                    "classification_name": "default",
+                    "conf_matrix": true
+                }
+            },
+            "test_config": {
+                "type": "evidently:test_v2:EqualMetricTest",
+                "is_critical": true,
+                "alias": null,
+                "label_filters": null,
+                "expected": {
+                    "relative": 0.2,
+                    "absolute": null
+                }
+            },
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:SingleValueBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:EqualMetricTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null,
+                    "expected": {
+                        "relative": 0.2,
+                        "absolute": null
+                    }
+                },
+                "metric_fingerprint": "2df7cb543daa4f42d1d5cdad5bb551ae"
+            }
+        },
+        {
+            "id": "eq",
+            "name": "TPR metric: Equal 0.871 ± 0.174",
+            "description": "TPR metric: Actual value 0.859  expected 0.871 ± 0.174",
+            "metric_config": {
+                "metric_id": "aede79b5b66270f86918a2111b694162",
+                "params": {
+                    "type": "evidently:metric_v2:TPR",
+                    "classification_name": "default",
+                    "pr_table": false
+                }
+            },
+            "test_config": {
+                "type": "evidently:test_v2:EqualMetricTest",
+                "is_critical": true,
+                "alias": null,
+                "label_filters": null,
+                "expected": {
+                    "relative": 0.2,
+                    "absolute": null
+                }
+            },
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:SingleValueBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:EqualMetricTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null,
+                    "expected": {
+                        "relative": 0.2,
+                        "absolute": null
+                    }
+                },
+                "metric_fingerprint": "aede79b5b66270f86918a2111b694162"
+            }
+        },
+        {
+            "id": "eq",
+            "name": "TNR metric: Equal 0.908 ± 0.182",
+            "description": "TNR metric: Actual value 0.900  expected 0.908 ± 0.182",
+            "metric_config": {
+                "metric_id": "48b057cb0301dad5740a4a1a25050ffe",
+                "params": {
+                    "type": "evidently:metric_v2:TNR",
+                    "classification_name": "default",
+                    "pr_table": false
+                }
+            },
+            "test_config": {
+                "type": "evidently:test_v2:EqualMetricTest",
+                "is_critical": true,
+                "alias": null,
+                "label_filters": null,
+                "expected": {
+                    "relative": 0.2,
+                    "absolute": null
+                }
+            },
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:SingleValueBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:EqualMetricTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null,
+                    "expected": {
+                        "relative": 0.2,
+                        "absolute": null
+                    }
+                },
+                "metric_fingerprint": "48b057cb0301dad5740a4a1a25050ffe"
+            }
+        },
+        {
+            "id": "eq",
+            "name": "FPR metric: Equal 0.092 ± 0.018",
+            "description": "FPR metric: Actual value 0.100  expected 0.092 ± 0.018",
+            "metric_config": {
+                "metric_id": "2e6d045688c97855c5661e6a8f6bd2e5",
+                "params": {
+                    "type": "evidently:metric_v2:FPR",
+                    "classification_name": "default",
+                    "pr_table": false
+                }
+            },
+            "test_config": {
+                "type": "evidently:test_v2:EqualMetricTest",
+                "is_critical": true,
+                "alias": null,
+                "label_filters": null,
+                "expected": {
+                    "relative": 0.2,
+                    "absolute": null
+                }
+            },
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:SingleValueBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:EqualMetricTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null,
+                    "expected": {
+                        "relative": 0.2,
+                        "absolute": null
+                    }
+                },
+                "metric_fingerprint": "2e6d045688c97855c5661e6a8f6bd2e5"
+            }
+        },
+        {
+            "id": "eq",
+            "name": "FNR metric: Equal 0.129 ± 0.026",
+            "description": "FNR metric: Actual value 0.141  expected 0.129 ± 0.026",
+            "metric_config": {
+                "metric_id": "d183f8fb51722080c04c08958a4579ff",
+                "params": {
+                    "type": "evidently:metric_v2:FNR",
+                    "classification_name": "default",
+                    "pr_table": false
+                }
+            },
+            "test_config": {
+                "type": "evidently:test_v2:EqualMetricTest",
+                "is_critical": true,
+                "alias": null,
+                "label_filters": null,
+                "expected": {
+                    "relative": 0.2,
+                    "absolute": null
+                }
+            },
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:SingleValueBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:EqualMetricTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null,
+                    "expected": {
+                        "relative": 0.2,
+                        "absolute": null
+                    }
+                },
+                "metric_fingerprint": "d183f8fb51722080c04c08958a4579ff"
+            }
+        },
+        {
+            "id": "lt",
+            "name": "Share of Drifted Columns: Less 0.500",
+            "description": "Share of Drifted Columns: Actual value 0.071 < 0.500",
+            "metric_config": {
+                "metric_id": "15e89f895b482f9b84ba7274ed18a106",
+                "params": {
+                    "type": "evidently:metric_v2:DriftedColumnsCount",
+                    "drift_share": 0.5
+                }
+            },
+            "test_config": {
+                "type": "evidently:test_v2:LessThanMetricTest",
+                "is_critical": true,
+                "alias": null,
+                "label_filters": null,
+                "threshold": 0.5
+            },
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:CountBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:LessThanMetricTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null,
+                    "threshold": 0.5
+                },
+                "metric_fingerprint": "15e89f895b482f9b84ba7274ed18a106",
+                "is_count": false
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column Age",
+            "description": "Drift score is 0.33. The drift detection method is Wasserstein distance (normed). The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "8f5d1c60a32d6fc1bd54bc53af61d8e8",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "Age",
+                    "method": "Wasserstein distance (normed)",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "FAIL",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "8f5d1c60a32d6fc1bd54bc53af61d8e8"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column BP",
+            "description": "Drift score is 0.01. The drift detection method is Wasserstein distance (normed). The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "0d8968abcbd907938ace7936cfd5103c",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "BP",
+                    "method": "Wasserstein distance (normed)",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "0d8968abcbd907938ace7936cfd5103c"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column Cholesterol",
+            "description": "Drift score is 0.02. The drift detection method is Wasserstein distance (normed). The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "41b6b7aca94431c3c81fc7a26eed7787",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "Cholesterol",
+                    "method": "Wasserstein distance (normed)",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "41b6b7aca94431c3c81fc7a26eed7787"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column Max HR",
+            "description": "Drift score is 0.01. The drift detection method is Wasserstein distance (normed). The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "3133b174770b80e180dda8d9656d8c1e",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "Max HR",
+                    "method": "Wasserstein distance (normed)",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "3133b174770b80e180dda8d9656d8c1e"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column ST depression",
+            "description": "Drift score is 0.01. The drift detection method is Wasserstein distance (normed). The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "86412f949a8780ec1d127cdc70fe8c0b",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "ST depression",
+                    "method": "Wasserstein distance (normed)",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "86412f949a8780ec1d127cdc70fe8c0b"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column Sex",
+            "description": "Drift score is 0.00. The drift detection method is Jensen-Shannon distance. The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "aa451151247cea20edd37ac847adbed1",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "Sex",
+                    "method": "Jensen-Shannon distance",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "aa451151247cea20edd37ac847adbed1"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column Chest pain type",
+            "description": "Drift score is 0.01. The drift detection method is Jensen-Shannon distance. The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "de498dba18494c4a68b2185a0ded6c12",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "Chest pain type",
+                    "method": "Jensen-Shannon distance",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "de498dba18494c4a68b2185a0ded6c12"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column FBS over 120",
+            "description": "Drift score is 0.00. The drift detection method is Jensen-Shannon distance. The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "5b0ac1440a25be97022d3ea2cf3a09bb",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "FBS over 120",
+                    "method": "Jensen-Shannon distance",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "5b0ac1440a25be97022d3ea2cf3a09bb"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column EKG results",
+            "description": "Drift score is 0.01. The drift detection method is Jensen-Shannon distance. The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "08bec89615c8b50308f1b0a158d7bec7",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "EKG results",
+                    "method": "Jensen-Shannon distance",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "08bec89615c8b50308f1b0a158d7bec7"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column Exercise angina",
+            "description": "Drift score is 0.00. The drift detection method is Jensen-Shannon distance. The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "070a73018520112b2fc1db2556e20774",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "Exercise angina",
+                    "method": "Jensen-Shannon distance",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "070a73018520112b2fc1db2556e20774"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column Slope of ST",
+            "description": "Drift score is 0.01. The drift detection method is Jensen-Shannon distance. The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "6a7cfa0b1b70a5c638dd662f0ea248d3",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "Slope of ST",
+                    "method": "Jensen-Shannon distance",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "6a7cfa0b1b70a5c638dd662f0ea248d3"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column Number of vessels fluro",
+            "description": "Drift score is 0.01. The drift detection method is Jensen-Shannon distance. The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "e0e8c6e08c8027389015c65f4705992c",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "Number of vessels fluro",
+                    "method": "Jensen-Shannon distance",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "e0e8c6e08c8027389015c65f4705992c"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column Thallium",
+            "description": "Drift score is 0.00. The drift detection method is Jensen-Shannon distance. The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "b5b79e86a6078258a654c76d805de2ee",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "Thallium",
+                    "method": "Jensen-Shannon distance",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "b5b79e86a6078258a654c76d805de2ee"
+            }
+        },
+        {
+            "id": "drift",
+            "name": "Value Drift for column Heart Disease",
+            "description": "Drift score is 0.01. The drift detection method is Jensen-Shannon distance. The drift threshold is 0.10.",
+            "metric_config": {
+                "metric_id": "63446143dff9de4fbf4583e6bb16f30c",
+                "params": {
+                    "type": "evidently:metric_v2:ValueDrift",
+                    "column": "Heart Disease",
+                    "method": "Jensen-Shannon distance",
+                    "threshold": 0.1
+                }
+            },
+            "test_config": {},
+            "status": "SUCCESS",
+            "bound_test": {
+                "type": "evidently:bound_test:ValueDriftBoundTest",
+                "test": {
+                    "type": "evidently:test_v2:ValueDriftTest",
+                    "is_critical": true,
+                    "alias": null,
+                    "label_filters": null
+                },
+                "metric_fingerprint": "63446143dff9de4fbf4583e6bb16f30c"
+            }
+        }
+    ]
+}

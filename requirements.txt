@@ -1,0 +1,10 @@
+numpy
+pydantic
+requests
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
+nbformat
+catboost
